@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "base": {
+    "path": "campus-592d75da7613.bin",
+    "packedSize": 2211030,
+    "rawSize": 9938568,
+    "triangles": 515917
+  },
+  "zones": [
+    {
+      "id": "z01",
+      "name": "西区球场",
+      "bounds": [
+        -1060.3663330078125,
+        -582.4447021484375,
+        -752.6087,
+        -359.5652
+      ],
+      "mid": {
+        "path": "z01-mid-a741f2dba1df.bin",
+        "packedSize": 52938,
+        "rawSize": 651896,
+        "triangles": 32944
+      },
+      "high": {
+        "path": "z01-high-10b081e14a66.bin",
+        "packedSize": 159759,
+        "rawSize": 914164,
+        "triangles": 40190
+      }
+    },
+    {
+      "id": "z02",
+      "name": "西区生活区",
+      "bounds": [
+        -757.1885986328125,
+        -582.4813842773438,
+        -422.8935241699219,
+        -405.0057
+      ],
+      "mid": {
+        "path": "z02-mid-c81683145776.bin",
+        "packedSize": 305300,
+        "rawSize": 1201980,
+        "triangles": 55882
+      },
+      "high": {
+        "path": "z02-high-dddac1afb155.bin",
+        "packedSize": 783508,
+        "rawSize": 1829080,
+        "triangles": 68550
+      }
+    },
+    {
+      "id": "z03",
+      "name": "西区东北公寓",
+      "bounds": [
+        -429.9659,
+        -582.6455688476562,
+        -87.19307708740234,
+        -405.2474670410156
+      ],
+      "mid": {
+        "path": "z03-mid-cb4e49efc38c.bin",
+        "packedSize": 110351,
+        "rawSize": 443668,
+        "triangles": 22424
+      },
+      "high": {
+        "path": "z03-high-cd535f7f0ab0.bin",
+        "packedSize": 301684,
+        "rawSize": 671468,
+        "triangles": 23218
+      }
+    },
+    {
+      "id": "z04",
+      "name": "地理路口",
+      "bounds": [
+        -85.44305419921875,
+        -582.216552734375,
+        45.06608200073242,
+        -409.63299560546875
+      ],
+      "mid": {
+        "path": "z04-mid-dada920c9708.bin",
+        "packedSize": 7661,
+        "rawSize": 26788,
+        "triangles": 1952
+      },
+      "high": {
+        "path": "z04-high-4b1923d5f324.bin",
+        "packedSize": 65515,
+        "rawSize": 91700,
+        "triangles": 2096
+      }
+    },
+    {
+      "id": "z05",
+      "name": "东区西侧公寓",
+      "bounds": [
+        47.937381744384766,
+        -582.3721313476562,
+        273.8789,
+        -426.8238220214844
+      ],
+      "mid": {
+        "path": "z05-mid-14f2a29d377e.bin",
+        "packedSize": 244450,
+        "rawSize": 925172,
+        "triangles": 42532
+      },
+      "high": {
+        "path": "z05-high-7072518713eb.bin",
+        "packedSize": 760622,
+        "rawSize": 1698276,
+        "triangles": 61602
+      }
+    },
+    {
+      "id": "z06",
+      "name": "东区东侧公寓",
+      "bounds": [
+        274.8425598144531,
+        -582.3811645507812,
+        490.0333251953125,
+        -426.8046875
+      ],
+      "mid": {
+        "path": "z06-mid-9605ad989cf3.bin",
+        "packedSize": 206238,
+        "rawSize": 770652,
+        "triangles": 36070
+      },
+      "high": {
+        "path": "z06-high-079d55a9baaf.bin",
+        "packedSize": 677264,
+        "rawSize": 1499004,
+        "triangles": 54978
+      }
+    },
+    {
+      "id": "z07",
+      "name": "东区食堂",
+      "bounds": [
+        492.55267333984375,
+        -582.4022827148438,
+        619.0991821289062,
+        -407.5292053222656
+      ],
+      "mid": {
+        "path": "z07-mid-81ed1e882e36.bin",
+        "packedSize": 161990,
+        "rawSize": 459336,
+        "triangles": 20298
+      },
+      "high": {
+        "path": "z07-high-dc1ab2942262.bin",
+        "packedSize": 380714,
+        "rawSize": 787380,
+        "triangles": 27390
+      }
+    },
+    {
+      "id": "z08",
+      "name": "东区东北绿地",
+      "bounds": [
+        917.6521606445312,
+        -412.81097412109375,
+        922.8274536132812,
+        -406.0849609375
+      ],
+      "mid": {
+        "path": "z08-mid-f331814e95ce.bin",
+        "packedSize": 1426,
+        "rawSize": 3000,
+        "triangles": 56
+      },
+      "high": {
+        "path": "z08-high-fbd0c0a78062.bin",
+        "packedSize": 2866,
+        "rawSize": 4732,
+        "triangles": 54
+      }
+    },
+    {
+      "id": "z09",
+      "name": "化工与化生楼",
+      "bounds": [
+        -1058.3892822265625,
+        -407.6510925292969,
+        -762.330322265625,
+        -206.81398010253906
+      ],
+      "mid": {
+        "path": "z09-mid-837cda14d260.bin",
+        "packedSize": 103047,
+        "rawSize": 433320,
+        "triangles": 23446
+      },
+      "high": {
+        "path": "z09-high-51ca48a6b506.bin",
+        "packedSize": 469230,
+        "rawSize": 885248,
+        "triangles": 29606
+      }
+    },
+    {
+      "id": "z10",
+      "name": "西区中央花园",
+      "bounds": [
+        -755.0706176757812,
+        -409.5431823730469,
+        -432.8208923339844,
+        -206.58062744140625
+      ],
+      "mid": {
+        "path": "z10-mid-e1c9a30859d9.bin",
+        "packedSize": 215336,
+        "rawSize": 645724,
+        "triangles": 29244
+      },
+      "high": {
+        "path": "z10-high-fe77cd222586.bin",
+        "packedSize": 1671788,
+        "rawSize": 2925616,
+        "triangles": 89095
+      }
+    },
+    {
+      "id": "z11",
+      "name": "博厚图书馆",
+      "bounds": [
+        -403.9039001464844,
+        -409.63623046875,
+        -89.82838439941406,
+        -206.1071014404297
+      ],
+      "mid": {
+        "path": "z11-mid-7337bf44cd42.bin",
+        "packedSize": 267421,
+        "rawSize": 1512328,
+        "triangles": 71758
+      },
+      "high": {
+        "path": "z11-high-8744feb1f7df.bin",
+        "packedSize": 1020507,
+        "rawSize": 2713376,
+        "triangles": 99239
+      }
+    },
+    {
+      "id": "z12",
+      "name": "过街天桥",
+      "bounds": [
+        -92.69538116455078,
+        -406.88720703125,
+        38.563,
+        -205.91920471191406
+      ],
+      "mid": {
+        "path": "z12-mid-c35d832cd50a.bin",
+        "packedSize": 149824,
+        "rawSize": 793232,
+        "triangles": 38788
+      },
+      "high": {
+        "path": "z12-high-d696c03a0b68.bin",
+        "packedSize": 231883,
+        "rawSize": 920088,
+        "triangles": 40446
+      }
+    },
+    {
+      "id": "z13",
+      "name": "体育馆",
+      "bounds": [
+        54.0426,
+        -389.6541442871094,
+        266.61932373046875,
+        -212.37347412109375
+      ],
+      "mid": {
+        "path": "z13-mid-78729d5a33e5.bin",
+        "packedSize": 87777,
+        "rawSize": 371340,
+        "triangles": 19802
+      },
+      "high": {
+        "path": "z13-high-14d9be6f1ffe.bin",
+        "packedSize": 456642,
+        "rawSize": 989920,
+        "triangles": 35527
+      }
+    },
+    {
+      "id": "z14",
+      "name": "艺术设计学院",
+      "bounds": [
+        273.70465087890625,
+        -408.2333984375,
+        484.4952697753906,
+        -211.60548400878906
+      ],
+      "mid": {
+        "path": "z14-mid-1f2f900ffbeb.bin",
+        "packedSize": 66777,
+        "rawSize": 328220,
+        "triangles": 18104
+      },
+      "high": {
+        "path": "z14-high-84b186ed9fd8.bin",
+        "packedSize": 586196,
+        "rawSize": 1071616,
+        "triangles": 34212
+      }
+    },
+    {
+      "id": "z15",
+      "name": "东区教学主楼",
+      "bounds": [
+        423.9406,
+        -408.4120788574219,
+        687.1482543945312,
+        -212.03651428222656
+      ],
+      "mid": {
+        "path": "z15-mid-8980725c2465.bin",
+        "packedSize": 290299,
+        "rawSize": 1020128,
+        "triangles": 46976
+      },
+      "high": {
+        "path": "z15-high-60452848efb0.bin",
+        "packedSize": 799963,
+        "rawSize": 1983072,
+        "triangles": 65435
+      }
+    },
+    {
+      "id": "z16",
+      "name": "新闻传播学院",
+      "bounds": [
+        692.9320678710938,
+        -402.38177490234375,
+        1067.286376953125,
+        -206.1791534423828
+      ],
+      "mid": {
+        "path": "z16-mid-a546ad119caa.bin",
+        "packedSize": 123245,
+        "rawSize": 532336,
+        "triangles": 28178
+      },
+      "high": {
+        "path": "z16-high-6e67f6d59f9e.bin",
+        "packedSize": 406885,
+        "rawSize": 934808,
+        "triangles": 32752
+      }
+    },
+    {
+      "id": "z17",
+      "name": "西区西南绿地",
+      "bounds": [
+        -1058.0050048828125,
+        -203.0738983154297,
+        -753.2785034179688,
+        -17.420671463012695
+      ],
+      "mid": {
+        "path": "z17-mid-077bfa4fa854.bin",
+        "packedSize": 24634,
+        "rawSize": 127932,
+        "triangles": 9928
+      },
+      "high": {
+        "path": "z17-high-ef253431a20d.bin",
+        "packedSize": 407704,
+        "rawSize": 573672,
+        "triangles": 13284
+      }
+    },
+    {
+      "id": "z18",
+      "name": "西区教学主楼与南门",
+      "bounds": [
+        -756.1038208007812,
+        -218.4061,
+        -425.9007568359375,
+        -17.1788387298584
+      ],
+      "mid": {
+        "path": "z18-mid-ea8f2ea9d141.bin",
+        "packedSize": 549034,
+        "rawSize": 3253140,
+        "triangles": 145490
+      },
+      "high": {
+        "path": "z18-high-ac71e87802dc.bin",
+        "packedSize": 1751834,
+        "rawSize": 5072636,
+        "triangles": 184643
+      }
+    },
+    {
+      "id": "z19",
+      "name": "科技园",
+      "bounds": [
+        -423.55511474609375,
+        -199.13528442382812,
+        -88.65436553955078,
+        -17.203664779663086
+      ],
+      "mid": {
+        "path": "z19-mid-cbe4f1d43726.bin",
+        "packedSize": 129779,
+        "rawSize": 565268,
+        "triangles": 29934
+      },
+      "high": {
+        "path": "z19-high-706242c3b1b5.bin",
+        "packedSize": 779412,
+        "rawSize": 1382720,
+        "triangles": 43054
+      }
+    },
+    {
+      "id": "z20",
+      "name": "盛北大街南段",
+      "bounds": [
+        -86.07835388183594,
+        -205.71202087402344,
+        43.978240966796875,
+        -17.95949363708496
+      ],
+      "mid": {
+        "path": "z20-mid-9f415550e4b3.bin",
+        "packedSize": 10769,
+        "rawSize": 41092,
+        "triangles": 3008
+      },
+      "high": {
+        "path": "z20-high-54ae402b7d09.bin",
+        "packedSize": 119925,
+        "rawSize": 166660,
+        "triangles": 3702
+      }
+    },
+    {
+      "id": "z21",
+      "name": "体育场",
+      "bounds": [
+        44.6843147277832,
+        -246.087,
+        270.75189208984375,
+        -17.237510681152344
+      ],
+      "mid": {
+        "path": "z21-mid-8b383a39ee0f.bin",
+        "packedSize": 78203,
+        "rawSize": 621688,
+        "triangles": 31768
+      },
+      "high": {
+        "path": "z21-high-c9eaf1c6b0f2.bin",
+        "packedSize": 217247,
+        "rawSize": 834444,
+        "triangles": 35130
+      }
+    },
+    {
+      "id": "z22",
+      "name": "东区南部绿地",
+      "bounds": [
+        272.58843994140625,
+        -207.08062744140625,
+        490.8086853027344,
+        -18.009220123291016
+      ],
+      "mid": {
+        "path": "z22-mid-f6aedb388bce.bin",
+        "packedSize": 18831,
+        "rawSize": 90992,
+        "triangles": 7008
+      },
+      "high": {
+        "path": "z22-high-a1c0164db6f7.bin",
+        "packedSize": 259575,
+        "rawSize": 367264,
+        "triangles": 8414
+      }
+    },
+    {
+      "id": "z23",
+      "name": "东区南门",
+      "bounds": [
+        491.06475830078125,
+        -205.5372772216797,
+        692.0125122070312,
+        -17.993520736694336
+      ],
+      "mid": {
+        "path": "z23-mid-994126190298.bin",
+        "packedSize": 18959,
+        "rawSize": 102728,
+        "triangles": 5952
+      },
+      "high": {
+        "path": "z23-high-158df18c9039.bin",
+        "packedSize": 176750,
+        "rawSize": 302396,
+        "triangles": 7930
+      }
+    },
+    {
+      "id": "z24",
+      "name": "东侧滨河步道",
+      "bounds": [
+        686.8134765625,
+        -213.47825622558594,
+        1067.0372314453125,
+        -16.946802139282227
+      ],
+      "mid": {
+        "path": "z24-mid-d846235061b5.bin",
+        "packedSize": 35791,
+        "rawSize": 161112,
+        "triangles": 11608
+      },
+      "high": {
+        "path": "z24-high-0cef2a9a2e03.bin",
+        "packedSize": 461463,
+        "rawSize": 666636,
+        "triangles": 15584
+      }
+    }
+  ]
+}

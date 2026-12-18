@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"/>
+<meta name="theme-color" content="#dae5eb"/>
+<link rel="preload" as="image" href="./views/1.webp"/>
+<link rel="icon" type="image/svg+xml" href="./mark.svg"/>
+<title>北湖校区 · 三维校园导览 | 长春工业大学</title>
+  <script type="module" crossorigin src="./assets/index-Bwnl43rb.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/graphics-D5wPE8Au.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-ftngqk87.css">
+</head>
+<body data-mode="orbit">
+<main id="app">
+  <canvas id="world" tabindex="0" aria-label="长春工业大学北湖校区三维模型"></canvas>
+  <div id="tags"></div>
+  <div id="reticle" hidden></div>
+  <header>
+    <div id="brand" class="glass">
+      <img src="./mark.svg" width="42" height="42" alt="">
+      <div><h1>长春工业大学</h1><div class="brand-sub">北湖校区<span></span>三维导览</div></div>
+    </div>
+    <div id="finder">
+      <div id="bar" class="glass">
+        <i data-i="Search"></i>
+        <input id="search" placeholder="搜索建筑、地点" type="text" inputmode="search" autocomplete="off" aria-label="搜索建筑、地点" role="combobox" aria-controls="places" aria-expanded="false" aria-autocomplete="list"/>
+        <kbd>/</kbd><button class="icon" id="dismiss" aria-label="关闭搜索" hidden><i data-i="X"></i></button>
+      </div>
+      <section id="results" class="glass" hidden>
+        <div id="filters"></div>
+        <div class="caption"><span id="results-label"></span><span id="count"></span></div>
+        <div id="places" role="listbox" aria-label="地点"></div>
+      </section>
+    </div>
+    <div id="tools" class="glass">
+      <button id="environment" aria-label="时间、天气与画质" title="时间、天气与画质" aria-expanded="false"><i data-i="Sun"></i><span>白天 · 晴</span></button>
+      <span class="divider"></span>
+      <button id="labels" aria-label="建筑标注" aria-pressed="true" title="显示或隐藏建筑标注"><i data-i="Tags"></i><span>标注</span><b></b></button>
+      <span class="divider"></span>
+      <button class="icon" id="help" aria-label="操作帮助" title="操作帮助"><i data-i="CircleHelp"></i></button>
+      <button class="icon" id="full" aria-label="全屏" title="全屏"><i data-i="Maximize"></i></button>
+    </div>
+  </header>
+  <nav id="zones" class="glass" aria-label="校区选择">
+    <button data-zone="all" aria-pressed="true">全校</button>
+    <button data-zone="west" aria-pressed="false">西区</button>
+    <button data-zone="east" aria-pressed="false">东区</button>
+  </nav>
+  <div id="spatial">
+    <button class="glass" id="north" title="恢复正北朝向" aria-label="恢复正北朝向">
+      <svg width="54" height="54" viewBox="-28 -28 56 56" aria-hidden="true">
+        <circle r="24.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-dasharray=".7 5.71" opacity=".35"/>
+        <text text-anchor="middle" y="-13" font-weight="750" font-size="10" fill="currentColor">N</text>
+        <path d="M0 -10 6 5 0 2 -6 5Z" fill="#a22a40"/><path d="M0 18 6 5 0 8 -6 5Z" fill="#80909d"/>
+      </svg>
+    </button>
+    <div class="rail glass">
+      <button class="icon" id="plus" aria-label="放大" title="放大"><i data-i="Plus"></i></button>
+      <button class="icon" id="minus" aria-label="缩小" title="缩小"><i data-i="Minus"></i></button>
+      <button class="icon" id="reset" aria-label="重置视角" title="重置视角 R"><i data-i="Scan"></i></button>
+    </div>
+  </div>
+  <section id="settings" class="glass" aria-label="场景设置" hidden>
+    <div class="row"><h2>场景设置</h2><button class="icon" id="dismiss-settings" aria-label="关闭场景设置"><i data-i="X"></i></button></div>
+    <h3>时间</h3>
+    <div class="options">
+      <button data-time="day"><i data-i="Sun"></i>白天</button><button data-time="sunset"><i data-i="Sunset"></i>黄昏</button><button data-time="night"><i data-i="Moon"></i>夜晚</button>
+    </div>
+    <h3>天气</h3>
+    <div class="options">
+      <button data-weather="clear"><i data-i="Sun"></i>晴</button><button data-weather="cloud"><i data-i="Cloud"></i>阴</button><button data-weather="rain"><i data-i="CloudRain"></i>雨</button><button data-weather="snow"><i data-i="Snowflake"></i>雪</button>
+    </div>
+    <h3>画质</h3>
+    <div class="options"><button data-quality="auto">自动</button><button data-quality="low">流畅</button><button data-quality="high">清晰</button></div>
+    <p id="quality-note"></p>
+    <h3>步行和骑行速度</h3>
+    <div class="options"><button data-pace="0.75">悠闲</button><button data-pace="1">标准</button><button data-pace="1.25">快速</button></div>
+    <h3>快速出发</h3>
+    <div id="depart"><select id="start-point" aria-label="快速出发地点"></select><button id="go-walk"><i data-i="Footprints"></i>步行</button><button id="go-bike"><i data-i="Bike"></i>骑行</button></div>
+    <button id="hide-ui"><i data-i="Camera"></i>隐藏界面拍照 <kbd>H</kbd></button>
+  </section>
+  <button id="map-open" class="glass" aria-label="校园地图与路线" title="校园地图 M"><i data-i="MapIcon"></i><span>校园地图</span></button>
+  <button id="mini" class="glass" aria-label="展开校园地图" title="展开校园地图 M">
+    <canvas id="mini-plan"></canvas><span><i data-i="Expand"></i></span>
+  </button>
+  <button id="person" class="glass" title="切换第一人称与跟随视角 V"><i data-i="PersonStanding"></i>跟随视角</button>
+  <div class="glass" id="guidance" hidden>
+    <button id="guide-open" title="查看完整路线"><span id="turn"><i data-i="ArrowUp"></i></span><span><b id="remaining"></b><small id="goal"></small></span></button>
+    <button id="auto-guide" title="自动沿路线前进，手动移动可接管" aria-pressed="false">自动前进</button>
+    <button id="guide-end" class="icon" aria-label="结束导航" title="结束导航"><i data-i="X"></i></button>
+  </div>
+  <section id="info" class="glass" aria-label="地点信息" hidden></section>
+  <div id="scale"><div id="meters"></div><div id="ruler"></div></div>
+  <button id="stream" hidden></button>
+  <button id="restore-ui" class="glass icon" aria-label="恢复界面" title="恢复界面 H" hidden><i data-i="Eye"></i></button>
+  <div id="dock">
+    <section id="ride" class="glass" aria-label="骑行仪表">
+      <i data-i="Bike"></i><span><strong id="kph">0</strong> km/h</span>
+      <span id="trip">0 m</span><button id="cruise" aria-pressed="false" title="直线巡航 C"><i data-i="Gauge"></i>巡航</button>
+    </section>
+    <nav id="modes" class="glass" aria-label="浏览模式">
+      <button data-mode="orbit" aria-pressed="true"><i data-i="Orbit"></i>鸟瞰</button>
+      <button data-mode="walk" aria-pressed="false"><i data-i="Footprints"></i>步行</button>
+      <button data-mode="bike" aria-pressed="false" title="上下自行车 B"><i data-i="Bike"></i>骑行</button>
+      <button data-mode="fly" aria-pressed="false"><i data-i="Send"></i>飞行</button>
+    </nav>
+    <div id="hint"></div>
+  </div>
+  <button class="glass" id="lock" hidden><i data-i="Crosshair"></i>锁定视角</button>
+  <div id="joy" aria-label="移动摇杆"><b></b></div>
+  <div id="vertical"><button class="glass icon" id="rise" aria-label="上升或跳跃"><i data-i="ArrowUp"></i></button><button class="glass icon" id="fall" aria-label="下降"><i data-i="ArrowDown"></i></button></div>
+  <div id="toast" role="status" hidden></div>
+  <section id="loading">
+    <div class="splash">
+      <div class="campus-title"><img src="./mark.svg" width="44" height="44" alt=""><div><h2>长春工业大学</h2><span>北湖校区 · 三维校园导览</span></div></div>
+      <div id="progress" role="progressbar" aria-label="校园加载进度" aria-valuenow="0"><b></b></div>
+      <div class="load-info"><p id="phase" aria-live="polite">正在准备三维校园…</p><b id="percent">0%</b></div>
+      <small>进入校园后，选择「骑行」就能骑车逛校园。</small>
+      <button class="primary" id="retry" hidden>重新加载</button>
+    </div>
+  </section>
+</main>
+<dialog id="atlas" class="glass">
+  <div class="row"><h2><i data-i="MapIcon"></i>校园地图</h2><div id="travel"><button data-travel="walk" aria-pressed="true"><i data-i="Footprints"></i>步行</button><button data-travel="bike" aria-pressed="false"><i data-i="Bike"></i>骑行</button></div><button class="icon" id="map-close" aria-label="关闭校园地图"><i data-i="X"></i></button></div>
+  <div id="map-stage">
+    <canvas id="plan" aria-label="北湖校区路线图，可拖动及缩放"></canvas>
+    <div class="map-tools glass">
+      <button class="icon" id="map-plus" aria-label="放大地图"><i data-i="Plus"></i></button><button class="icon" id="map-minus" aria-label="缩小地图"><i data-i="Minus"></i></button><button class="icon" id="map-fit" aria-label="查看完整路线"><i data-i="Scan"></i></button>
+    </div>
+    <span class="north">N<i data-i="ArrowUp"></i></span>
+  </div>
+  <div class="journey">
+    <label><i data-i="CircleDot"></i><select id="departure" aria-label="起点"></select></label>
+    <button class="icon" id="swap" aria-label="交换起点终点" title="交换起点、终点"><i data-i="ArrowUpDown"></i></button>
+    <label><i data-i="MapPin"></i><select id="destination" aria-label="终点"></select></label>
+  </div>
+  <div id="itinerary"><p id="map-note" role="status"></p><button id="begin" class="primary"><i data-i="Navigation"></i>开始导航</button></div>
+</dialog>
+<dialog id="instructions" class="glass">
+  <div class="row"><h2>操作指南</h2><button class="icon" id="finish" aria-label="关闭帮助"><i data-i="X"></i></button></div>
+  <h3>鸟瞰校园</h3>
+  <p>左键拖动旋转，右键拖动平移，滚轮缩放。触屏可单指旋转，双指缩放或平移。</p>
+  <p>点击建筑或标注查看详情。按 <kbd>/</kbd> 搜索名称、用途或编号，选择「前往门前」切换到步行视角。</p>
+  <h3>步行与飞行</h3>
+  <p>按住左键拖动环顾，或开启「锁定视角」用鼠标转向。按 <kbd>Esc</kbd> 释放光标。触屏用左下摇杆移动，滑动空白处转向。</p>
+  <div class="shortcuts">
+    <span>前后左右</span><kbd>W A S D</kbd><span>加速</span><kbd>Shift</kbd>
+    <span>跳跃 / 飞行升降</span><kbd>空格 / E Q</kbd><span>切换飞行</span><kbd>F</kbd>
+    <span>重置全景</span><kbd>R</kbd><span>开启或关闭标注</span><kbd>L</kbd>
+  </div>
+  <h3>骑车逛校园</h3>
+  <p>按 <kbd>B</kbd> 原地上下车。步行经过停车点时，也可以点击「在此骑行」。W 蹬车，A / D 转向，Shift 加速，松手滑行，S 或空格刹车。按 C 切换直线巡航。触屏使用摇杆或按住「加速」「刹车」。天桥处自动下车，过桥后可再次骑行。</p>
+  <h3>路线与人物</h3>
+  <p>按 M 打开地图，选择起点并点击地图标注设置终点。选择步行或骑行，跟随蓝色地面箭头，或点「自动前进」，手动移动即可接管。步行和骑行时按 V 切换第一人称和跟随视角，第一人称可低头看脚步。跟随视角下站定后拖动，可以从四周观察人物。用右上角的天气图标切换时间、天气、画质和速度，也能选择出发地点。按 H 隐藏或恢复界面。</p>
+  <small>本模型用于校园外景导览。部分楼高、立面及设施位置为估计值，通行情况以现场为准。</small>
+</dialog>
+</body>
+</html>
